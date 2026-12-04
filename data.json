@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T12:46:48.015131+00:00",
+  "updatedAt": "2026-12-04T02:13:04.081609+00:00",
   "data": {
-    "spDraw": 5.342,
-    "earningsYield": 5.67,
-    "treasuryYield": 5.06,
+    "spDraw": 5.281,
+    "earningsYield": 5.666,
+    "treasuryYield": 5.07,
     "aiDraw": 18.335,
-    "kospiDraw": 39.456,
+    "kospiDraw": 37.922,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -14,7 +14,7 @@
     "memoryPriceM1": 3.226,
     "memoryPriceM2": 4.167,
     "memoryTwoMonthDecline": false,
-    "goldDraw": 33.466,
+    "goldDraw": 32.295,
     "cbBuyingMaintained": null,
     "fedCutPivot": false,
     "fedCutCount": 0,
@@ -28,9 +28,9 @@
       "spDraw": {
         "provider": "Macro Dashboard",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "marketDate": "2026-12-02",
+        "marketDate": "2026-12-03",
         "definition": "spx USD close; drawdown from highest closing price in trailing 365 days",
-        "currentClose": 7401.2598,
+        "currentClose": 7405.98,
         "peakClose": 7818.9302,
         "originalSource": "Yahoo Finance ^GSPC",
         "feedUrl": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json"
@@ -38,9 +38,9 @@
       "goldDraw": {
         "provider": "Macro Dashboard",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "marketDate": "2026-12-02",
+        "marketDate": "2026-12-03",
         "definition": "gold USD close; drawdown from highest closing price in trailing 365 days",
-        "currentClose": 3665.1001,
+        "currentClose": 3729.6001,
         "peakClose": 5508.6001,
         "originalSource": "Yahoo Finance GCZ26.CMX",
         "feedUrl": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json"
@@ -48,7 +48,7 @@
       "treasuryYield": {
         "provider": "Macro Dashboard",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "marketDate": "2026-12-01",
+        "marketDate": "2026-12-02",
         "definition": "US 10-year Treasury constant maturity yield, percentage points",
         "originalSource": "FRED DGS10",
         "feedUrl": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json"
@@ -121,25 +121,25 @@
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-03",
+        "marketDate": "2026-12-04",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5518.27,
+        "currentClose": 5658.1401,
         "peakClose": 9114.5498
       },
       "earningsYield": {
         "provider": "FactSet Earnings Insight",
         "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf",
-        "marketDate": "2026-12-02",
+        "marketDate": "2026-12-03",
         "forwardPE": 17.1,
         "reportClose": 7175.83,
         "impliedForwardEPS": 419.64,
-        "spxClose": 7401.2598,
+        "spxClose": 7405.98,
         "definition": "Forward 12M EPS implied by FactSet (report close / forward P/E) divided by latest S&P500 close"
       },
       "fedCutPivot": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-02",
+        "marketDate": "2026-12-03",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
@@ -150,7 +150,7 @@
       "fedCutCount": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-02",
+        "marketDate": "2026-12-03",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
@@ -166,7 +166,7 @@
       "macro-dashboard": {
         "status": "mapped",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "sourceUpdated": "2026-12-02T21:51+00:00",
+        "sourceUpdated": "2026-12-04T01:20+00:00",
         "availableSeries": [
           "dxy",
           "fng",
