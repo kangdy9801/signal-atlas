@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T19:19:34.505421+00:00",
+  "updatedAt": "2026-12-05T09:24:28.320245+00:00",
   "data": {
-    "spDraw": 5.281,
-    "earningsYield": 5.714,
+    "spDraw": 6.674,
+    "earningsYield": 5.8,
     "treasuryYield": 5.08,
-    "aiDraw": 19.454,
-    "kospiDraw": 39.456,
+    "aiDraw": 19.718,
+    "kospiDraw": 42.492,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -14,7 +14,7 @@
     "memoryPriceM1": 3.226,
     "memoryPriceM2": 4.167,
     "memoryTwoMonthDecline": false,
-    "goldDraw": 33.949,
+    "goldDraw": 31.166,
     "cbBuyingMaintained": null,
     "fedCutPivot": false,
     "fedCutCount": 0,
@@ -28,9 +28,9 @@
       "spDraw": {
         "provider": "Macro Dashboard",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "marketDate": "2026-12-03",
+        "marketDate": "2026-12-04",
         "definition": "spx USD close; drawdown from highest closing price in trailing 365 days",
-        "currentClose": 7405.98,
+        "currentClose": 7297.0698,
         "peakClose": 7818.9302,
         "originalSource": "Yahoo Finance ^GSPC",
         "feedUrl": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json"
@@ -40,7 +40,7 @@
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
         "marketDate": "2026-12-04",
         "definition": "gold USD close; drawdown from highest closing price in trailing 365 days",
-        "currentClose": 3638.5,
+        "currentClose": 3791.8,
         "peakClose": 5508.6001,
         "originalSource": "Yahoo Finance GCZ26.CMX",
         "feedUrl": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json"
@@ -115,25 +115,25 @@
         "ticker": "AIQ",
         "marketDate": "2026-12-04",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 56.495,
+        "currentClose": 56.31,
         "peakClose": 70.14
       },
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-03",
+        "marketDate": "2026-12-04",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5518.27,
+        "currentClose": 5241.5498,
         "peakClose": 9114.5498
       },
       "earningsYield": {
         "provider": "FactSet Earnings Insight",
         "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
-        "marketDate": "2026-12-03",
+        "marketDate": "2026-12-04",
         "forwardPE": 17.5,
         "reportClose": 7405.98,
         "impliedForwardEPS": 423.2,
-        "spxClose": 7405.98,
+        "spxClose": 7297.0698,
         "definition": "Forward 12M EPS implied by FactSet (report close / forward P/E) divided by latest S&P500 close"
       },
       "fedCutPivot": {
@@ -166,7 +166,7 @@
       "macro-dashboard": {
         "status": "mapped",
         "url": "https://raw.githubusercontent.com/kangdy9801/macro-dashboard/main/data/market.json",
-        "sourceUpdated": "2026-12-04T11:11+00:00",
+        "sourceUpdated": "2026-12-05T03:45+00:00",
         "availableSeries": [
           "dxy",
           "fng",
