@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T10:06:11.417626+00:00",
+  "updatedAt": "2026-12-07T23:56:14.109014+00:00",
   "data": {
     "spDraw": 6.674,
     "earningsYield": 5.8,
     "treasuryYield": 5.08,
-    "aiDraw": 19.718,
-    "kospiDraw": 42.686,
+    "aiDraw": 21.372,
+    "kospiDraw": 42.492,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -113,17 +113,17 @@
       "aiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "AIQ",
-        "marketDate": "2026-12-04",
+        "marketDate": "2026-12-07",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 56.31,
+        "currentClose": 55.15,
         "peakClose": 70.14
       },
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-07",
+        "marketDate": "2026-12-04",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5223.9399,
+        "currentClose": 5241.5498,
         "peakClose": 9114.5498
       },
       "earningsYield": {
@@ -139,7 +139,7 @@
       "fedCutPivot": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-06",
+        "marketDate": "2026-12-07",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
@@ -150,7 +150,7 @@
       "fedCutCount": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-06",
+        "marketDate": "2026-12-07",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
