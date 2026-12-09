@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T21:59:55.590294+00:00",
+  "updatedAt": "2026-12-09T13:05:09.302128+00:00",
   "data": {
     "spDraw": 6.674,
     "earningsYield": 5.8,
     "treasuryYield": 5.08,
     "aiDraw": 19.974,
-    "kospiDraw": 42.686,
+    "kospiDraw": 42.28,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -121,9 +121,9 @@
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-07",
+        "marketDate": "2026-12-09",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5223.9399,
+        "currentClose": 5260.8799,
         "peakClose": 9114.5498
       },
       "earningsYield": {
@@ -139,7 +139,7 @@
       "fedCutPivot": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-08",
+        "marketDate": "2026-12-09",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
@@ -150,7 +150,7 @@
       "fedCutCount": {
         "provider": "FRED (St. Louis Fed)",
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-        "marketDate": "2026-12-08",
+        "marketDate": "2026-12-09",
         "definition": "Cuts to the fed funds target upper bound since the most recent hike. 1 = watch, 2+ = pivot",
         "targetUpper": 4.0,
         "lastHike": "2026-09-17",
