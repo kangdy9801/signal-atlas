@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T13:05:09.302128+00:00",
+  "updatedAt": "2026-12-10T01:01:36.566709+00:00",
   "data": {
     "spDraw": 6.674,
     "earningsYield": 5.8,
     "treasuryYield": 5.08,
     "aiDraw": 19.974,
-    "kospiDraw": 42.28,
+    "kospiDraw": 40.893,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -121,9 +121,9 @@
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-09",
+        "marketDate": "2026-12-10",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5260.8799,
+        "currentClose": 5387.3198,
         "peakClose": 9114.5498
       },
       "earningsYield": {
