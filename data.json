@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T15:36:12.967009+00:00",
+  "updatedAt": "2026-12-11T03:41:59.552300+00:00",
   "data": {
     "spDraw": 6.674,
     "earningsYield": 5.8,
     "treasuryYield": 5.08,
-    "aiDraw": 20.523,
-    "kospiDraw": 42.28,
+    "aiDraw": 21.999,
+    "kospiDraw": 44.039,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -115,15 +115,15 @@
         "ticker": "AIQ",
         "marketDate": "2026-12-10",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 55.745,
+        "currentClose": 54.71,
         "peakClose": 70.14
       },
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-09",
+        "marketDate": "2026-12-11",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5260.8799,
+        "currentClose": 5100.5498,
         "peakClose": 9114.5498
       },
       "earningsYield": {
