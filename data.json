@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T16:44:26.594669+00:00",
+  "updatedAt": "2026-12-12T03:33:39.805473+00:00",
   "data": {
     "spDraw": 9.476,
-    "earningsYield": 5.979,
+    "earningsYield": 5.997,
     "treasuryYield": 4.93,
-    "aiDraw": 21.001,
-    "kospiDraw": 41.291,
+    "aiDraw": 20.972,
+    "kospiDraw": 44.437,
     "kospiForwardPER": null,
     "semiExportM1": 178.8,
     "semiExportM2": 209.0,
@@ -115,24 +115,24 @@
         "ticker": "AIQ",
         "marketDate": "2026-12-11",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 55.41,
+        "currentClose": 55.43,
         "peakClose": 70.14
       },
       "kospiDraw": {
         "provider": "Yahoo Finance / yfinance",
         "ticker": "^KS11",
-        "marketDate": "2026-12-10",
+        "marketDate": "2026-12-11",
         "definition": "Trailing 365-calendar-day highest closing price; index or ETF proxy; dividend-adjusted as provided",
-        "currentClose": 5351.0898,
+        "currentClose": 5064.3198,
         "peakClose": 9114.5498
       },
       "earningsYield": {
         "provider": "FactSet Earnings Insight",
-        "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+        "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
         "marketDate": "2026-12-11",
-        "forwardPE": 17.5,
-        "reportClose": 7405.98,
-        "impliedForwardEPS": 423.2,
+        "forwardPE": 16.6,
+        "reportClose": 7046.57,
+        "impliedForwardEPS": 424.49,
         "spxClose": 7078.0098,
         "definition": "Forward 12M EPS implied by FactSet (report close / forward P/E) divided by latest S&P500 close"
       },
@@ -204,7 +204,7 @@
       },
       "factset": {
         "status": "mapped",
-        "reportDate": "2026-12-04",
+        "reportDate": "2026-12-11",
         "mappedFields": [
           "earningsYield"
         ]
